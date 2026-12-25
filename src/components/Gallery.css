@@ -1,0 +1,41 @@
+.gallery-container{
+    width: 100%;
+    min-height: auto;
+}
+
+.gallery-row{
+    display: flex;
+}
+
+.art{
+    width: 100%;
+    min-height: 500px;
+}
+
+.art-1{
+    background-image: url("../assets/images/desktop/image-gallery-milkbottles.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.art-2{
+    background-image: url("../assets/images/desktop/image-gallery-orange.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.art-3{
+    background-image: url("../assets/images/desktop/image-gallery-cone.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.art-4{
+    background-image: url("../assets/images/desktop/image-gallery-sugarcubes.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
