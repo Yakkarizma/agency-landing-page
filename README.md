@@ -1,16 +1,50 @@
-# React + Vite
+# Frontend Mentor - Agency landing page Solution
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This is a solution to the [Agency landing page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/agency-landing-page-7yVs3B6ef).
 
-Currently, two official plugins are available:
+## Table of contents
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Overview](#overview)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+- [Author](#author)
+- [Acknowledgments](#acknowledgments)
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Overview
 
-## Expanding the Oxlint configuration
+### Screenshot
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+![](assets/img/screenshot.png)
+![](assets/img/screenshot-2.png)
+![](assets/img/screenshot-3.png)
+
+### Links
+
+- Solution URL: [https://github.com/Yakkarizma/agency-landing-page]
+- Live Site URL: [https://yakkarizma.github.io/agency-landing-page/]
+
+## My process
+
+### Built with
+
+- React
+- JavaScript (ES6+)
+- Semantic HTML5 markup
+- CSS3
+- CSS Custom Properties
+- Flexbox
+- CSS Grid
+- Responsive Design
+- Mobile First Workflow
+
+## Author
+
+- GitHub - [Berke Karabulut](https://github.com/Yakkarizma)
+- Frontend Mentor - [@Yakkarizma](https://www.frontendmentor.io/profile/Yakkarizma)
+
+## Acknowledgments
+
+I would like to thank Frontend Mentor for their excellent solutions and for helping me with my development.
