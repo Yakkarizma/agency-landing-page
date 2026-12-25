@@ -27,10 +27,18 @@ body{
     font-size: 18px;
     font-family: 'Barlow', sans-serif;
     font-weight: 600;
-    color: var(--Grey-600);
+    color: var(--Grey-550);
 }
 
 h1, h2, h3, h4, h5, h6{
     font-family: 'Fraunces', serif;
-    font-weight: 700;
+    font-weight: 800;
+    color: var(--Grey-950);
+}
+
+.container{
+    width: 100%;
+    max-width: 1500px;
+    min-height: 100vh;
+    margin: 0 auto;
 }
