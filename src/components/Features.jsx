@@ -8,7 +8,7 @@ export default function Features() {
                     <div>
                         <h1>Transform your brand</h1>
                         <p>We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling visuals that do most of the marketing for you.</p>
-                        <a href="#">LEARN MORE</a>
+                        <a href="#"> LEARN MORE </a>
                     </div>
                 </div>
                 <div className="feature-item-2 feature"></div>
@@ -17,9 +17,9 @@ export default function Features() {
                 <div className="feature-item-3 feature"></div>
                 <div className="feature-item-4 feature">
                     <div>
-                        <h1>Stand out to tthe right audience</h1>
+                        <h1>Stand out to the right audience</h1>
                         <p>Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we'll build and extend your brand in digital places.</p>
-                        <a href="#">LEARN MORE</a>
+                        <a href="#"> LEARN MORE </a>
                     </div>
                 </div>
             </div>

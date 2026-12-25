@@ -39,3 +39,31 @@
     background-position: center;
     background-repeat: no-repeat;
 }
+
+@media (max-width: 750px){
+    .gallery-row{
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .art{
+        min-height: 0;
+        aspect-ratio: 1;
+    }
+
+    .art-1{
+        background-image: url("../assets/images/mobile/image-gallery-milkbottles.jpg");
+    }
+
+    .art-2{
+        background-image: url("../assets/images/mobile/image-gallery-orange.jpg");
+    }
+
+    .art-3{
+        background-image: url("../assets/images/mobile/image-gallery-cone.jpg");
+    }
+
+    .art-4{
+        background-image: url("../assets/images/mobile/image-gallery-sugar-cubes.jpg");
+    }
+}

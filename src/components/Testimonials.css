@@ -54,3 +54,33 @@
     color: var(--Grey-400);
     font-size: 14px;
 }
+
+@media (max-width: 750px){
+    .testimonials-container{
+        padding: 64px 24px 88px;
+    }
+
+    .testimonials-container h2{
+        margin-bottom: 60px;
+        font-size: 14px;
+        letter-spacing: 4px;
+    }
+
+    .testimonials-row{
+        flex-direction: column;
+        align-items: center;
+        gap: 64px;
+    }
+
+    .testimonials-row > div{
+        width: 100%;
+    }
+
+    .testimonials-row img{
+        margin-bottom: 32px;
+    }
+
+    .testimonials-row p:not(:last-child){
+        margin-bottom: 32px;
+    }
+}

@@ -72,3 +72,22 @@
     width: 18px;
     height: 18px;
 }
+
+@media (max-width: 750px){
+    .footer-container{
+        height: 300px;
+    }
+
+    .footer-container .logo img{
+        margin-bottom: 36px;
+    }
+
+    .footer-links{
+        gap: 48px;
+        margin-bottom: 64px;
+    }
+
+    .socials{
+        gap: 28px;
+    }
+}

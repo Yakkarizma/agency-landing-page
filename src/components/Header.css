@@ -47,3 +47,60 @@
     background-color: rgba(255, 255, 255, 0.3);
     color: var(--White) !important;
 }
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 750px) {
+    .header {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .menu-toggle img {
+        display: block;
+        width: 24px;
+        height: 18px;
+    }
+
+    .header nav {
+        position: absolute;
+        top: 100%;
+        left: 1.5rem;
+        right: 1.5rem;
+        z-index: 10;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+
+        background-color: white;
+        padding: 2rem;
+    }
+
+    .nav-links a {
+        color: var(--Grey-600);
+    }
+
+    .nav-links .contact-btn {
+        background-color: var(--Yellow-500);
+        color: var(--Grey-950);
+    }
+}

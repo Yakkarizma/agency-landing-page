@@ -31,3 +31,26 @@
 
     margin-top: 78px;
 }
+
+@media (max-width: 750px) {
+    .hero {
+        height: 500px;
+        min-height: 800px;
+        background-image: url("../assets/images/mobile/image-header.jpg");
+    }
+
+    .hero-content {
+        padding: 50px 20px 0;
+    }
+
+    .hero-content h1 {
+        max-width: 340px;
+        font-size: 40px;
+        line-height: 1.25;
+        letter-spacing: 6px;
+    }
+
+    .hero-content img {
+        margin-top: 48px;
+    }
+}
