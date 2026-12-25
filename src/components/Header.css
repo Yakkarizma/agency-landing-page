@@ -1,0 +1,49 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 2rem 3rem;
+    width: 100%;
+}
+
+.logo img {
+    display: block;
+    width: 170px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--White);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.contact-btn {
+    display: inline-block;
+    background-color: var(--White);
+    color: var(--Grey-950) !important;
+
+    padding: 15px 25px;
+    border-radius: 30px;
+
+    font-family: 'Fraunces', serif;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+}
+
+.contact-btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: var(--White) !important;
+}

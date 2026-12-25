@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    /* Primary Colors */
+    --Red-400: hsl(7, 99%, 70%);
+    --Yellow-500: hsl(51, 100%, 49%);
+    --Green-800: hsl(167, 40%, 24%);
+    --Blue-800: hsl(198, 62%, 26%);
+    --Green-500: hsl(167, 34%, 41%);
+
+    /* Neutral Colors */
+    --Grey-950: hsl(212, 27%, 19%);
+    --Grey-600: hsl(213, 9%, 39%);
+    --Grey-550: hsl(232, 10%, 55%);
+    --Grey-400: hsl(210, 4%, 67%);
+    --White: hsl(0, 100%, 100%);
+}
+
+body{
+    font-size: 18px;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 600;
+    color: var(--Grey-600);
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+}

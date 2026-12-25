@@ -1,0 +1,33 @@
+.hero {
+    width: 100%;
+    min-height: 800px;
+
+    background-image: url("../assets/images/desktop/image-header.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    padding-top: 2rem;
+}
+
+.hero-content h1 {
+    color: var(--White);
+    font-size: 3.5rem;
+    font-weight: 900;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+.hero-content img {
+    width: 36px;
+    height: auto;
+
+    margin-top: 5rem;
+}
