@@ -17,9 +17,9 @@ This is a solution to the [Agency landing page challenge on Frontend Mentor](htt
 
 ### Screenshot
 
-![](assets/img/screenshot.png)
-![](assets/img/screenshot-2.png)
-![](assets/img/screenshot-3.png)
+![](assets/images/screenshot.png)
+![](assets/images/screenshot-2.png)
+![](assets/images/screenshot-3.png)
 
 ### Links
 
