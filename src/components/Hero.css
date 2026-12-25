@@ -14,14 +14,14 @@
     align-items: center;
 
     text-align: center;
-    padding-top: 2rem;
+    padding-top: 64px;
 }
 
 .hero-content h1 {
     color: var(--White);
-    font-size: 3.5rem;
+    font-size: 56px;
     font-weight: 900;
-    letter-spacing: 8px;
+    letter-spacing: 9px;
     text-transform: uppercase;
 }
 
@@ -29,5 +29,5 @@
     width: 36px;
     height: auto;
 
-    margin-top: 5rem;
+    margin-top: 78px;
 }

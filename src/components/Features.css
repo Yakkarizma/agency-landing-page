@@ -18,6 +18,35 @@
     justify-content: center;
 }
 
+.feature-item-1 > div,
+.feature-item-4 > div{
+    width: 350px;
+}
+
+.feature-item-1 h1,
+.feature-item-4 h1{
+    max-width: 340px;
+    margin-bottom: 34px;
+    font-size: 40px;
+    line-height: 1.12;
+}
+
+.feature-item-1 p,
+.feature-item-4 p{
+    margin-bottom: 38px;
+    line-height: 1.7;
+}
+
+.feature-item-1 a,
+.feature-item-4 a{
+    color: var(--Grey-950);
+    font-family: 'Fraunces', serif;
+    font-size: 15px;
+    font-weight: 900;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
 .feature-item-2{
     background-image: url("../assets/images/desktop/image-transform.jpg");
     background-size: cover;
@@ -47,6 +76,36 @@
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+.feature-item-5 > div,
+.feature-item-6 > div{
+    align-self: flex-end;
+    max-width: 350px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.feature-item-5 h1,
+.feature-item-6 h1{
+    margin-bottom: 24px;
+    font-size: 28px;
+}
+
+.feature-item-5 p,
+.feature-item-6 p{
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.feature-item-5 h1,
+.feature-item-5 p{
+    color: var(--Green-800);
+}
+
+.feature-item-6 h1,
+.feature-item-6 p{
+    color: var(--Blue-800);
 }
 
 .feature-item-6{
